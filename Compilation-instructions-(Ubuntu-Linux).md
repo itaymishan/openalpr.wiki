@@ -1,0 +1,45 @@
+1. Make sure that dependencies and required tools are installed
+  * sudo apt-get install libpng12-dev libjpeg62-dev libtiff4-dev zlib1g-dev
+  * sudo apt-get install build-essential
+  * sudo apt-get install autoconf automake libtool
+  * sudo apt-get install git-core
+  * sudo apt-get install cmake
+
+2. install opencv (tutorial) 
+3. download and install leptonica and tesseract-ocr
+  * tesseract-ocr requires leptonica and at least one language package.  
+  * http://www.leptonica.org/source/leptonica-1.70.tar.gz
+  * https://tesseract-ocr.googlecode.com/files/tesseract-ocr-3.02.02.tar.gz
+  * https://tesseract-ocr.googlecode.com/files/tesseract-ocr-3.02.eng.tar.gz
+  * move the downloaded tarballs to some directory. I will assume that they are located at /usr/local/src/openalpr/. 
+ 
+4. unpack the tarballs: 
+  * tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.02.tar.gz 
+  * tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.02.eng.tar.gz
+  * tar xf /usr/local/src/openalpr/leptonica-1.70.tar.gz
+ 
+5. compile leptonica:
+  * cd  /usr/local/src/openalpr/leptonica-1.70/
+  * ./configure --prefix=/usr/local
+  * make
+  * make install
+ 
+6. compile tesseract:
+  * cd /usr/local/src/openalpr/tesseract-ocr/
+  * ./autogen.sh
+  * ./configure
+  * make
+  * sudo make install
+  * sudo ldconfig
+
+7. clone the openalpr repo to /usr/local/src/openalpr/ directory
+  * cd /usr/local/src/openalpr/
+  * git clone https://github.com/openalpr/openalpr.git
+
+8. update CMakeLists.txt compile openalpr
+  * cd /usr/local/src/openalpr/openalpr/
+  * gedit CMakeLists.txt &
+    * SET(OpenCV_DIR "/usr/local/lib")
+    * SET(Tesseract_DIR "/usr/local/src/openalpr/tesseract-ocr")
+  * cmake ./
+  * make
