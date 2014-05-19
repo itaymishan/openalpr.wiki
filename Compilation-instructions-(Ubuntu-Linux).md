@@ -1,3 +1,34 @@
+# The Easy Way
+## (Ubuntu 14.04+ or Debian jessie/sid+)
+
+```
+# Install prerequisites
+sudo apt-get install libopencv-dev libtesseract-dev git cmake build-essential
+
+# Download the OpenALPR source code
+git clone https://github.com/openalpr/openalpr.git
+
+# Setup the build directory
+cd openalpr/src
+mkdir build
+cd build
+
+# setup the compile environment
+cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..
+
+# compile the library
+make
+
+# Install the binaries/libraries to your local system (prefix is /usr)
+sudo make install
+
+# Test the library
+wget http://easy-clan.com/ski/pics/license_plate.JPG -O lp.jpg
+alpr lp.jpg
+```
+
+# The Harder Way (Compile all dependencies manually)
+
 1. Make sure that dependencies and required tools are installed
   * sudo apt-get install libpng12-dev libjpeg62-dev libtiff4-dev zlib1g-dev
   * sudo apt-get install build-essential
