@@ -75,3 +75,5 @@ alpr lp.jpg
     * SET(Tesseract_DIR "/usr/local/src/openalpr/tesseract-ocr")
   * cmake ./
   * make
+
+Note: For Tesseract 3.03 the source files can be downloaded from the main svn branch or https://drive.google.com/folderview?id=0B7l10Bj_LprhQnpSRkpGMGV2eE0&usp=sharing#list. 
