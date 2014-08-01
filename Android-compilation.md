@@ -1,4 +1,4 @@
-This is a guide to compile the library for android :
+This is a guide to compile the library for android contributed by Jérémy VIENNE:
 
 Tutorial for compiling OpenALPR for Android devices
 
