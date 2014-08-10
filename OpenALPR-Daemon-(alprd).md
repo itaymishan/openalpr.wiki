@@ -14,7 +14,8 @@ Alprd operates as follows:
 Alprd can be used in two modes:
   1. Recognition results are streamed to an HTTP server
   2. Recognition results can be read from the beanstalkd queue
-                                                                     
+
+```                                                                     
     +------------------+                     +-------------+         
     |                  |  MJPEG       POST   |             |         
     |  Network Camera  | <---+      +------> | HTTP Server |         
@@ -32,10 +33,11 @@ Alprd can be used in two modes:
                                | Beastalkd queue |                   
                                |                 |                   
                                +-----------------+                   
+```
 
 The diagram above shows alprd being used to stream data to another HTTP server.  alprd is configured with a remote HTTP address.  As plates are identified, the server sends the JSON data to the remote HTTP server.  The beanstalkd queue and the alprd process are colocated on the same server.
 
-
+```
 +------------------+                                         
 |                  |  MJPEG                                  
 |  Network Camera  | <---+                                   
@@ -53,6 +55,7 @@ The diagram above shows alprd being used to stream data to another HTTP server. 
                            | Beastalkd queue | <------+      
                            |                 |               
                            +-----------------+               
+```
 
 The diagram above shows alprd being used without the HTTP server.  In this case, a beanstalkd consumer can be used to drain the results from the beanstalkd queue.  The beanstalkd tube name is "alprd."  Beanstalkd consumers can be written in any language, and can be colocated on the alprd server or located elsewhere.
 
