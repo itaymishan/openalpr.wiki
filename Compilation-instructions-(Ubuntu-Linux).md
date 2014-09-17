@@ -1,7 +1,7 @@
 # The Easy Way
 ## (Ubuntu 14.04+ or Debian jessie/sid+)
 
-```
+``` bash
 # Install prerequisites
 sudo apt-get install libopencv-dev libtesseract-dev git cmake build-essential libleptonica-dev
 sudo apt-get install liblog4cplus-dev libcurl3-dev uuid-dev
