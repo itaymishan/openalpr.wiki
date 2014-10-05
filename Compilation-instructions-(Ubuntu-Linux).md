@@ -1,5 +1,17 @@
+# The Easiest Way
+## (Ubuntu 14.04 64-bit)
+
+    sudo echo "deb [arch=amd64] http://deb.openalpr.com/opensource/ openalpr main" > /etc/apt/sources.list.d/openalpr.list
+    sudo apt-get update
+    sudo apt-get install openalpr
+
+Test the library
+
+    wget http://easy-clan.com/ski/pics/license_plate.JPG -O lp.jpg
+    alpr lp.jpg
+
 # The Easy Way
-## (Ubuntu 14.04+ or Debian jessie/sid+)
+## (Ubuntu 14.04+)
 
 ``` bash
 # Install prerequisites
