@@ -27,7 +27,7 @@ mkdir build
 cd build
 
 # setup the compile environment
-cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr ..
+cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DCMAKE_INSTALL_SYSCONFDIR:PATH=/etc ..
 
 # compile the library
 make
