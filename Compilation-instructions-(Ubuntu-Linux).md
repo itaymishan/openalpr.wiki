@@ -8,8 +8,11 @@
 
 Test the library
 
-    wget http://easy-clan.com/ski/pics/license_plate.JPG -O lp.jpg
-    alpr lp.jpg
+    wget http://plates.openalpr.com/ea7the.jpg
+    alpr -c us ea7the.jpg
+
+    wget http://plates.openalpr.com/h786poj.jpg
+    alpr -c eu h786poj.jpg
 
 # The Easy Way
 ## (Ubuntu 14.04+)
