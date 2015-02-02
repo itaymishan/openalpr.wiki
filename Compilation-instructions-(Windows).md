@@ -1,3 +1,5 @@
+[Video Tutorial](https://www.youtube.com/watch?v=ooPln41Q6iM&feature=youtu.be)
+
 * Ensure you have a version of Visual Studio that is at least 2008 or above
 * Download and install cmake for windows
   * http://www.cmake.org/cmake/resources/software.html
