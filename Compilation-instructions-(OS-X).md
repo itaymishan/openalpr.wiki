@@ -10,4 +10,7 @@ Using Homebrew:
 
 `brew install cmake`
 
-Download and install OpenCV from http://opencv.org/downloads.html
+`brew tap homebrew/science`
+
+`brew install opencv`
+
