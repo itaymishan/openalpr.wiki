@@ -14,3 +14,4 @@ Using Homebrew:
 
 `brew install opencv`
 
+`brew install log4cplus`
