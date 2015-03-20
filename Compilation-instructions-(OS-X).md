@@ -7,6 +7,7 @@ Instructions for compiling on OS X.
 Using Homebrew:
 
 `brew install tesseract`
+
 `brew install cmake`
 
 Download and install OpenCV from http://opencv.org/downloads.html
