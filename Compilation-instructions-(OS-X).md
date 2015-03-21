@@ -1,6 +1,6 @@
 Instructions for compiling on OS X, tested on OS X 10.9.5 (Mavericks).
 
-(Details to follow.)
+(Details to follow; see https://github.com/openalpr/openalpr/issues/92 for a narrative.)
 
 ## Install dependencies
 
