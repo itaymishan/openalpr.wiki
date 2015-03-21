@@ -6,7 +6,7 @@ Instructions for compiling on OS X, tested on OS X 10.9.5 (Mavericks).
 
 Using Homebrew:
 
-`brew install tesseract`
+`brew install tesseract --devel`
 
 `brew install cmake`
 
