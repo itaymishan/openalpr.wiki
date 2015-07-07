@@ -1,3 +1,8 @@
+# The Easy Way
+
+[OpenALPR Windows Build Scripts](https://github.com/peters/openalpr-windows)
+
+# The Harder Way
 [Video Tutorial](http://youtu.be/ooPln41Q6iM)
 
 * Ensure you have a version of Visual Studio that is at least 2008 or above
