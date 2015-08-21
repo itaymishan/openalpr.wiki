@@ -147,6 +147,15 @@ for plate in results['results']:
 alpr.unload()
 ```
 
+### Node.js
+
+A Node.js binding to OpenALPR is available here:
+https://www.npmjs.com/package/node-openalpr
+
+The source code is available here:
+https://github.com/netPark/node-openalpr
+
+
 ### OpenALPR Agent
 
 OpenALPR can also be configured as a "black box" that makes data available to other systems.  When configured in this mode, OpenALPR is installed as a Linux daemon, and is configured to monitor one or more MJPEG video streams.  It automatically processes the images and produces JSON data describing the license plates found int he images.  This data can either be pushed to another server (as an HTTP POST) or pulled from another server (via beanstalkd queue).
