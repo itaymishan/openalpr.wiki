@@ -43,7 +43,7 @@ make
 sudo make install
 
 # Test the library
-wget http://easy-clan.com/ski/pics/license_plate.JPG -O lp.jpg
+wget http://plates.openalpr.com/h786poj.jpg -O lp.jpg
 alpr lp.jpg
 ```
 
