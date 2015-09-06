@@ -129,7 +129,7 @@ if not alpr.is_loaded():
 alpr.set_top_n(20)
 alpr.set_default_region("md")
 
-results = alpr.recognize_array("/path/to/image.jpg")
+results = alpr.recognize_file("/path/to/image.jpg")
 
 i = 0
 for plate in results['results']:
