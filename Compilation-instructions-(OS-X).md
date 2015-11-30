@@ -28,7 +28,8 @@ mkdir build
 cd build
 
 # setup the compile environment
-cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DCMAKE_INSTALL_SYSCONFDIR:PATH=/etc ..
+# add flag : CMAKE_MACOSX_RPATH 
+cmake .. -DCMAKE_INSTALL_PREFIX:PATH=/usr -DCMAKE_INSTALL_SYSCONFDIR:PATH=/etc -DCMAKE_MACOSX_RPATH=true
 
 # compile the library
 make
