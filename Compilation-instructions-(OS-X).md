@@ -6,15 +6,10 @@ Instructions for compiling on OS X, tested on OS X 10.9.5 (Mavericks).
 
 Using Homebrew:
 
-`brew install tesseract`
-
-`brew install cmake`
-
-`brew tap homebrew/science`
-
-`brew install opencv`
-
-`brew install log4cplus`
+```sh
+brew tap homebrew/science
+brew install tesseract cmake opencv log4cplus
+```
 
 ## Build the package
 
