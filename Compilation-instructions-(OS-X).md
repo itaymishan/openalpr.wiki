@@ -6,7 +6,7 @@ Instructions for compiling on OS X, tested on OS X 10.9.5 (Mavericks).
 
 Using Homebrew:
 
-`brew install tesseract --devel`
+`brew install tesseract`
 
 `brew install cmake`
 
@@ -38,6 +38,6 @@ make
 sudo make install
 
 # Test the library
-wget http://easy-clan.com/ski/pics/license_plate.JPG -O lp.jpg
+wget http://i.imgur.com/pjukRD0.jpg -O lp.jpg
 alpr lp.jpg
 ```
