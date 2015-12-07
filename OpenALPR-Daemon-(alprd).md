@@ -28,11 +28,11 @@ Alprd can be used in two modes:
                      |              |                                
                      | alprd server |                                
                      |              |                                
-                     +---------+----+------------+                   
-                               |                 |                   
-                               | Beastalkd queue |                   
-                               |                 |                   
-                               +-----------------+                   
+                     +---------+----+-------------+                   
+                               |                  |                   
+                               | Beanstalkd queue |                   
+                               |                  |                   
+                               +------------------+                   
 ```
 
 The diagram above shows alprd being used to stream data to another HTTP server.  alprd is configured with a remote HTTP address.  As plates are identified, the server sends the JSON data to the remote HTTP server.  The beanstalkd queue and the alprd process are colocated on the same server.
@@ -43,18 +43,18 @@ The diagram above shows alprd being used to stream data to another HTTP server. 
 |  Network Camera  | <---+                                   
 |                  |     |                                   
 +------------------+     |                                   
-                         |                       +----------+
-                         |                       |Processing|
-                         |                       +----+-----+
-                 +-------+------+                     |      
-                 |              |                     |      
-                 | alprd server |                     |      
-                 |              |                     |      
-                 +---------+----+------------+        |      
-                           |                 |        |      
-                           | Beastalkd queue | <------+      
-                           |                 |               
-                           +-----------------+               
+                         |                        +----------+
+                         |                        |Processing|
+                         |                        +----+-----+
+                 +-------+------+                      |      
+                 |              |                      |      
+                 | alprd server |                      |      
+                 |              |                      |      
+                 +---------+----+-------------+        |      
+                           |                  |        |      
+                           | Beanstalkd queue | <------+      
+                           |                  |               
+                           +------------------+               
 ```
 
 The diagram above shows alprd being used without the HTTP server.  In this case, a beanstalkd consumer can be used to drain the results from the beanstalkd queue.  The beanstalkd tube name is "alprd."  Beanstalkd consumers can be written in any language, and can be colocated on the alprd server or located elsewhere.
