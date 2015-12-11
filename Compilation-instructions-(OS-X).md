@@ -2,13 +2,18 @@ Instructions for compiling on OS X, tested on OS X 10.9.5 (Mavericks).
 
 (Details to follow; see https://github.com/openalpr/openalpr/issues/92 for a narrative.)
 
-## Install dependencies
+## Install with Homebrew (Easy Install)
 
 Using Homebrew:
 
 ```sh
 brew tap homebrew/science
-brew install tesseract cmake opencv log4cplus
+
+# openalpr v2.2.0 (https://github.com/Homebrew/homebrew-science/pull/3073)
+brew install openalpr
+
+# install HEAD
+brew install --HEAD openalpr
 ```
 
 ## Build the package
