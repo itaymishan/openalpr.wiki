@@ -88,7 +88,7 @@ Results
 The following is an example of the JSON results.  These results are initially stored in the beanstalkd queue, and then optionally sent in an HTTP post.
 
     {
-      "version": 1
+      "version": 1,
       "uuid": "e11e0acc-6aaf-4817-9299-9e6773043b8e",
       "camera_id": 1,
       "site_id": "watchtower-hq",
