@@ -71,7 +71,7 @@ if (!alpr.IsLoaded())
 alpr.DefaultRegion = "md";
 
 var results = alpr.Recognize("/path/to/image.jpg");
-
+int i = 0;
 foreach (var result in results.Plates)
 {
     Console.WriteLine("Plate {0}: {1} result(s)", i++, result.TopNPlates.Count);
